@@ -84,6 +84,7 @@ Getting different opinions, resources and books from other parents' recommendati
 - [Attachment Parenting](https://www.attachmentparenting.org/)
 - [Growth Mindset Parenting](https://www.mindsetworks.com/parents/growth-mindset-parenting)
 - [AQ Kids — Resilience Quiz](https://ordinarymantrying.com/tools/aq-kids/) - Free browser quiz that helps parents assess their child's resilience (AQ). Generates a personalized PDF report with a parent's letter. No sign-up needed.
+- [Name Tracing](https://nametracing.org/) - Free browser-based printable name tracing worksheet generator on three-line handwriting paper (print, cursive, and dotted styles) for preschool and early elementary learners. Exports US Letter or A4 PDF/PNG with no sign-up or watermark.
 
 ## Courses
 - [Scientific Secrets for Raising Kids Who Thrive](https://www.thegreatcourses.com/courses/scientific-secrets-for-raising-kids-who-thrive.html)
