@@ -32,6 +32,7 @@ Getting different opinions, resources and books from other parents' recommendati
 - [Dad.info - Support for fathers](https://dad.info/)
 - [Fathers.com - The National Center for Fathering](https://fathers.com/)
 - [HealthyChildren.org - American Academy of Pediatrics](https://www.healthychildren.org/)
+- [AI Toy Check - Tests, privacy and costs of talking AI toys](https://www.aitoycheck.com/)
 - [The Bump](https://www.thebump.com/)
 - [PBS Parents](https://www.pbs.org/parents/)
 - [Parenting Science](https://parentingscience.com/)
